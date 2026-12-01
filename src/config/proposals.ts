@@ -20,14 +20,16 @@ const emptyBudget = (): Budget => ({
 });
 
 const entries = [
-  { id: "proposta-05", label: "Proposta 05", image: "proposta-05", title: "Projetores alinhados no topo", description: "Projetores alinhados em pares no coroamento. Os cabos recebem luz pelas duas extremidades e os pilares ganham reforço descendente.", points: ["Cabos de aço e pilares", "Lateral de concreto da escada", "Ponto de luz próximo ao banco"] },
-  { id: "proposta-06", label: "Proposta 06", image: "proposta-06-azul-vivo", title: "Travessia iluminada", description: "A proposta completa integra a torre, o acesso e o contorno dos painéis metálicos até a outra margem, com iluminação azul em destaque.", points: ["Cabos de acesso e concreto da escada", "Pilares e pórtico da outra margem", "Contorno LED nas grades da passarela"], led: true },
+  { image: "proposta-05", title: "Projetores alinhados no topo", description: "Projetores alinhados em pares no coroamento. Os cabos recebem luz pelas duas extremidades e os pilares ganham reforço descendente.", points: ["Cabos de aço e pilares", "Lateral de concreto da escada", "Ponto de luz próximo ao banco"] },
+  { image: "proposta-06-azul-vivo", title: "Travessia iluminada", description: "A proposta completa integra a torre, o acesso e o contorno dos painéis metálicos até a outra margem, com iluminação azul em destaque.", points: ["Cabos de acesso e concreto da escada", "Pilares e pórtico da outra margem", "Contorno LED nas grades da passarela"], led: true },
+  { image: "proposta-03-led-escadaria", title: "Travessia e escadaria com LED", description: "Além dos painéis da passarela, os contornos de LED iluminam os guarda-corpos da escadaria de acesso.", points: ["Contorno LED nas grades da escadaria e da passarela", "Luz nos cabos de acesso e nas faces dos pilares", "Luz azul no pórtico da outra margem"], led: true },
 ];
 
-export const proposals = entries.map(({ image, ...entry }) => {
+export const proposals = entries.map(({ image, ...entry }, index) => {
+  const number = String(index + 1).padStart(2, "0");
   const budget = emptyBudget();
   if ("led" in entry && entry.led) budget.items.push({ equipment: "Iluminação linear LED dos painéis", quantity: null, unitPrice: null });
-  return { ...entry, photo: photo(image, entry.title + " na Ponte Pênsil"), budget };
+  return { ...entry, id: "proposta-" + number, label: "Proposta " + number, photo: photo(image, entry.title + " na Ponte Pênsil"), budget };
 });
 
 const currency = new Intl.NumberFormat("pt-BR", { style: "currency", currency: "BRL" });

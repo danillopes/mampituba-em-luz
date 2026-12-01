@@ -64,7 +64,7 @@ export function Investment({ selected, onSelect }: { selected: number; onSelect:
         </div>
         <div className="table-wrap comparison-table">
           <table>
-            <caption>Comparativo das duas propostas</caption>
+            <caption>Comparativo das três propostas</caption>
             <thead><tr><th scope="col">Proposta</th><th scope="col">Investimento</th><th scope="col">Potência</th><th scope="col">Consumo mensal</th><th scope="col">Prazo</th></tr></thead>
             <tbody>{proposals.map((item, index) => <tr key={item.id} data-current={index === selected}>
               <th scope="row"><button type="button" className="link-line" onClick={() => onSelect(index)}>{item.label} · {item.title}</button></th>
