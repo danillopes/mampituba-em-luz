@@ -1,4 +1,4 @@
-:HL["/mampituba-em-luz/_next/static/chunks/2k-u1r0h3ztq1.css","style"]
+:HL["/mampituba-em-luz/_next/static/chunks/2eln23uc5prwm.css","style"]
 :HL["/mampituba-em-luz/_next/static/media/archivo_latin_wdth_normal-s.p.1h4hl0m83hjjz.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"npsvKJ9wq5p8uS7ZpThDu","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"MKVipEXsKAEZvKkXtWhJo","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
