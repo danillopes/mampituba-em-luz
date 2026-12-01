@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://danillopes.github.io/mampituba-em-luz/sitemap.xml
