@@ -246,7 +246,7 @@ img { -webkit-user-drag: none; }
 .compact-specs div { display: grid; grid-template-columns: 1fr 1fr; gap: .5rem; padding-block: .55rem; border-bottom: 1px solid var(--color-smoke); font-size: .875rem; }
 .compact-specs dt { color: var(--color-mist); }
 .compact-specs dd { text-align: right; margin: 0; }
-.proposal-thumbs { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: .5rem; }
+.proposal-thumbs { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: .5rem; }
 .proposal-thumb { min-width: 0; display: grid; gap: .25rem; text-align: left; color: var(--color-silver); border-bottom: 2px solid transparent; padding-bottom: .35rem; font-size: .875rem; }
 .proposal-thumb[aria-pressed=true] { color: var(--color-brand); border-color: var(--color-brand); }
 .proposal-thumb .scene { display: block; aspect-ratio: 1.6; }
@@ -299,7 +299,7 @@ tr[data-current=true] th { color: var(--color-brand); }
 .is-presenting .proposal-image, .is-presenting .rgb-image { aspect-ratio: auto; height: min(58svh, 48rem); }
 .is-presenting .presentation-toggle { color: var(--color-brand); }
 @media (min-width: 48rem) {
-  .proposal-thumbs { grid-template-columns: repeat(6,minmax(0,1fr)); }
+  .proposal-thumbs { grid-template-columns: repeat(2,minmax(0,11rem)); }
   .calculator-inputs, .calculator-results { grid-template-columns: repeat(3,minmax(0,1fr)); }
 }
 @media (min-width: 64rem) {

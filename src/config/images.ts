@@ -16,8 +16,8 @@ export const rgbScenes = [
   { id: "azul", label: "Azul", color: "#4384ff", use: "Novembro Azul" },
   { id: "rosa", label: "Rosa", color: "#f45a9b", use: "Outubro Rosa" },
   { id: "verde", label: "Verde", color: "#36bd78", use: "Eventos e campanhas institucionais" },
-  { id: "dourado", label: "Dourado", color: "#edb556", use: "Iluminação comemorativa e arquitetural" },
-].map((item) => ({ ...item, photo: photo("rgb-" + item.id, "Ponte Pênsil com iluminação " + item.label.toLowerCase()) }));
+  { id: "dourado", label: "Âmbar", color: "#edb556", use: "Iluminação comemorativa e arquitetural" },
+].map((item) => ({ ...item, photo: photo(item.id === "azul" ? "proposta-06-azul-vivo" : "rgb-" + item.id, "Ponte Pênsil com iluminação " + item.label.toLowerCase()) }));
 
 export const campaignViews = [
   { id: "aerea", label: "Vista aérea" },
@@ -33,7 +33,7 @@ export const campaigns = [
   ...campaign,
   views: campaignViews.map((view) => {
     const filename = campaign.id === "novembro-azul" && view.id === "escadaria"
-      ? "proposta-06"
+      ? "proposta-06-azul-vivo"
       : campaign.id === "novembro-azul" && view.id === "passarela"
         ? "interior"
         : campaign.id + (view.id === "aerea" ? "" : "-" + view.id);

@@ -15,7 +15,7 @@ Abra [http://localhost:3000](http://localhost:3000). No Windows, também é poss
 
 ## Editar a apresentação
 
-- `src/config/proposals.ts` centraliza as seis propostas, seus equipamentos e os dados comerciais. Campos sem informação ficam como “A definir”. Subtotais são calculados quando a quantidade e o valor unitário estão preenchidos.
+- `src/config/proposals.ts` centraliza as duas propostas, seus equipamentos e os dados comerciais. Campos sem informação ficam como “A definir”. Subtotais são calculados quando a quantidade e o valor unitário estão preenchidos.
 - `src/config/images.ts` organiza as imagens do projeto, as cenas RGB e as três perspectivas das datas comemorativas. Os arquivos WebP ficam em `public/media`.
 - `src/config/content.ts` contém os textos e contatos. O logotipo oficial é servido localmente a partir de `public/brand`.
 

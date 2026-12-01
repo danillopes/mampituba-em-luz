@@ -14,7 +14,7 @@ const slides = [
 export function Presentation({ hero, project, footer }: { hero: ReactNode; project: ReactNode; footer: ReactNode }) {
   const [presenting, setPresenting] = useState(false);
   const [slide, setSlide] = useState(0);
-  const [selected, setSelected] = useState(5);
+  const [selected, setSelected] = useState(1);
   const wasFullscreen = useRef(false);
 
   function goTo(index: number) {

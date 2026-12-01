@@ -85,7 +85,7 @@ export function Gallery({ selected, onSelect }: { selected: number; onSelect: (i
               </button>
             </div>
           </div>
-          <div className="proposal-thumbs" aria-label="Seis propostas">
+          <div className="proposal-thumbs" aria-label="Propostas selecionadas">
             {proposals.map((item, index) => (
               <button key={item.id} className="proposal-thumb" aria-pressed={selected === index} type="button" onClick={() => onSelect(index)}>
                 <span className="scene"><SceneImage photo={{ ...item.photo, alt: "" }} sizes="180px" /></span><span>{item.label}</span>
